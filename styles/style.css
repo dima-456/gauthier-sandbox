@@ -1,21 +1,24 @@
 body {
-    font-family: 'Helvetica';
-    padding-top: 6rem;
+  font-family: "Helvetica";
+  padding-top: 6rem;
 }
 
 h1 {
-    font-size: 2.5rem;
+  font-size: 2.5rem;
 }
 
 section {
-    margin: 0 auto;
-    max-width: 600px;
-    width: 85%;
-    padding-bottom: 2rem;
-    margin-bottom: 2rem;
-    border-bottom: 1px solid gray;
+  margin: 0 auto;
+  max-width: 600px;
+  width: 85%;
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid gray;
 }
 
 p {
-    font-size: 1.25rem;
+  font-size: 1.25rem;
+}
+p.big {
+  font-size: 2rem;
 }
